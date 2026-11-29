@@ -29,6 +29,7 @@ origins = [
     "https://kylegerner.vercel.app",  # Alternate production frontend URL
     "https://kylegerner.dev",      # Production frontend URL (bare domain)
     "https://www.kylegerner.dev",  # Production frontend URL (with www)
+    "https://original.kylegerner.dev", # Legacy (original) frontend URL
 ]
 
 # Allow frontend (localhost:3000 if local) to talk to backend
